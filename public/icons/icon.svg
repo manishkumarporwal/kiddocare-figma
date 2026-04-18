@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="#7C3AED"/>
+  <!-- Baby face circle -->
+  <circle cx="256" cy="220" r="110" fill="white"/>
+  <!-- Eyes -->
+  <circle cx="220" cy="200" r="14" fill="#7C3AED"/>
+  <circle cx="292" cy="200" r="14" fill="#7C3AED"/>
+  <!-- Smile -->
+  <path d="M210 245 Q256 290 302 245" stroke="#7C3AED" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <!-- Hair tuft -->
+  <path d="M230 115 Q256 90 282 115" stroke="white" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- Heart below -->
+  <path d="M256 390 L200 340 Q176 316 200 298 Q224 280 256 310 Q288 280 312 298 Q336 316 312 340 Z" fill="#F59E0B"/>
+  <!-- Ears -->
+  <circle cx="146" cy="220" r="22" fill="white"/>
+  <circle cx="366" cy="220" r="22" fill="white"/>
+</svg>

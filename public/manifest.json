@@ -1,0 +1,37 @@
+{
+  "name": "Kiddocare — Trusted Nannies in Bangalore",
+  "short_name": "Kiddocare",
+  "description": "Find verified nannies and babysitters in Bangalore. Hourly, daily & monthly childcare made easy.",
+  "theme_color": "#7C3AED",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "lang": "en-IN",
+  "categories": ["lifestyle", "kids", "family"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Find a Nanny",
+      "short_name": "Find Nanny",
+      "description": "Search for caregivers in Bangalore",
+      "url": "/find-nanny",
+      "icons": [{ "src": "/icons/icon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "WhatsApp Us",
+      "short_name": "WhatsApp",
+      "description": "Chat with Kiddocare on WhatsApp",
+      "url": "https://wa.me/919742372079?text=Hi%20Kiddocare!",
+      "icons": [{ "src": "/icons/icon.svg", "sizes": "any" }]
+    }
+  ]
+}
